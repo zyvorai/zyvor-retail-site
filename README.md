@@ -69,14 +69,54 @@ All of them: **[Gallery](docs/GALLERY.md)**.
 
 ## What a trading day needs
 
-| Module | What it covers |
-|---|---|
-| **Capability packs** | Toggle Retail, Restaurant, Aggregators, HR and Tasks in Settings; navigation and APIs follow |
-| **Point of sale** | Barcode scan, gift-card redeem, cash/card/UPI split, park/recall, blind Z and printable tax invoices |
-| **Catalogue** | SKUs, daypart prices, 86/MRP/allergens, CSV/Excel import with upsert |
-| **Restaurant / channels / HR** | Floor and KOT, tips, reservations; aggregator stubs; attendance, leave and pay runs (not live delivery APIs or biometrics) |
-| **Inventory & purchasing** | Batches, FEFO, transfers, stock counts, POs, invoice paste, supplier returns |
-| **Customers and markets** | Loyalty, CRM labels; IN/EU/US/UK/AE market locale; pickup storefront |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Capability packs**
+
+Toggle Retail, Restaurant, Aggregators, HR and Tasks in Settings; navigation and APIs follow
+
+</td>
+<td width="33%" valign="top">
+
+**Point of sale**
+
+Barcode scan, gift-card redeem, cash/card/UPI split, park/recall, blind Z and printable tax invoices
+
+</td>
+<td width="33%" valign="top">
+
+**Catalogue**
+
+SKUs, daypart prices, 86/MRP/allergens, CSV/Excel import with upsert
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Restaurant / channels / HR**
+
+Floor and KOT, tips, reservations; aggregator stubs; attendance, leave and pay runs (not live delivery APIs or biometrics)
+
+</td>
+<td width="33%" valign="top">
+
+**Inventory & purchasing**
+
+Batches, FEFO, transfers, stock counts, POs, invoice paste, supplier returns
+
+</td>
+<td width="33%" valign="top">
+
+**Customers and markets**
+
+Loyalty, CRM labels; IN/EU/US/UK/AE market locale; pickup storefront
+
+</td>
+</tr>
+</table>
 
 Every row is implemented and covered by the repository's tests. Details: **[Modules](docs/MODULES.md)**.
 
