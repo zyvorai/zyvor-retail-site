@@ -1,43 +1,18 @@
 # Getting started
 
-**Pilot release 0.29.0 · Fictional data only · Not a certified tax or accounting system.**
+**Pilot release 0.32.0 · Fictional data only · Not a certified tax or accounting system.**
 
-> **The one-command installer is not available at present:** this repository has no published GitHub release, so the `releases/latest/download` links return 404. Write to sales@zyvor.dev.
+Three ways to try Zyvor Retail: the Mac app, a live demo in the browser, or a source ZIP for evaluators.
 
-Three ways to try Zyvor Retail: a one-command install on your computer, a live demo in the browser, or a source ZIP for evaluators.
+## 1. The Mac app (Apple silicon)
 
-## 1. Try it on your computer (recommended)
+1. Download [Zyvor-Retail-0.32.0.dmg](https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/Zyvor-Retail-0.32.0.dmg).
+2. Open it and drag **Zyvor Retail** to Applications.
+3. Start it, choose the admin email and a password of at least 12 characters, and keep the fictional demo catalogue on.
 
-One command, about five minutes, Mac / Windows / Linux. Nothing leaves your machine. Guided steps with pictures: **[Try it](https://zyvorai.github.io/zyvor-retail-site/try/)**.
+Data stays in `~/Library/Application Support/Zyvor Retail`. To remove everything, delete the app and that folder. A 30-day trial key is available from [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20trial%20key).
 
-**Mac / Linux** — open Terminal, paste:
-
-```bash
-curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh | sh -s -- up --demo
-```
-
-**Windows** — open PowerShell, paste (runs inside WSL 2):
-
-```powershell
-& ([scriptblock]::Create((irm https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.ps1))) up --demo
-```
-
-The installer shows step progress, prints the admin **email and password** (save them), opens `http://127.0.0.1:8080`, and seeds a fictional catalogue. Native Windows desktop uses the NSIS `*-setup.exe` from a source build (see app `docs/INSTALL.md`). Afterwards:
-
-```bash
-~/.zyvor-retail/zyvor-retail test        # expect "all checks passed"
-~/.zyvor-retail/zyvor-retail uninstall   # remove containers and data
-```
-
-Release assets and checksums: [Releases](RELEASES.md). Evaluators with source can also build an optional **native desktop** shell (Tauri + sidecar) for macOS / Linux / Windows; that path is separate from this container trial and is not durable offline POS.
-
-### Read the installer first
-
-```bash
-curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh -o get.sh
-less get.sh
-sh get.sh up --demo
-```
+There are no Windows or Linux installers, and the one-command container trial is no longer published. Checksums: [Releases](RELEASES.md).
 
 ## 2. The live demo (no install)
 
@@ -77,9 +52,3 @@ Treat Zyvor Retail as a **pilot**. The core trading, stock, tax-invoice and ledg
 ## Tell us how it went
 
 [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20feedback), or a **Feedback** issue here (never include customer data, passwords or payment details).
-
-## Access token (private image)
-
-The container image is private. Ask sales@zyvor.dev for a read-only token. The installer prompts for it once (hidden), signs in to ghcr.io, pulls the image and signs out.
-Unattended: `RETAIL_GHCR_TOKEN=... sh get.sh up --demo` (set the variable on the `sh` side of a pipe) or `--token-file path`. On Windows set `$env:RETAIL_GHCR_TOKEN` before running `get.ps1`;
-it is forwarded into WSL without appearing on a command line.

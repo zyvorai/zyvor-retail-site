@@ -92,7 +92,7 @@ Hashed passwords, opaque HttpOnly sessions, CSRF protection, persistent throttle
 
 | Local / desktop | Compose with HTTPS | Kubernetes |
 |---|---|---|
-| Python 3.12 with SQLite, or an optional native desktop shell (Tauri + sidecar) for macOS / Linux / Windows. One command, no packages, no build step, nothing leaves your machine. | A standalone stack with Envoy terminating TLS, redirects, rate limits and private operations routes. | Non-root pods, probes, default-deny network policies, data and backup volumes, an edge-only autoscaler and a scheduled verified backup. |
+| Python 3.12 with SQLite, or the desktop app for Macs with Apple silicon. Nothing leaves your machine. | A standalone stack with Envoy terminating TLS, redirects, rate limits and private operations routes. | Non-root pods, probes, default-deny network policies, data and backup volumes, an edge-only autoscaler and a scheduled verified backup. |
 
 ---
 
@@ -108,17 +108,11 @@ Open it from the **[website](https://zyvorai.github.io/zyvor-retail-site/#demo)*
 
 ## Try it on your computer
 
-**The one-command installer is not available at present:** this repository has no published release, so the `get.sh` and `get.ps1` download links below return 404. The container image is also private and needs a token from Zyvor. To try it now, use the live demo above or write to [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot).
+**Mac with Apple silicon only.** Download [Zyvor-Retail-0.32.0.dmg](https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/Zyvor-Retail-0.32.0.dmg) (signed with Developer ID and notarized by Apple), open it, drag **Zyvor Retail** to Applications and start it. On first launch you choose the admin email and a password of at least 12 characters. A 30-day trial key is available from [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20trial%20key).
 
-Once a release is published it is one command for Mac, Windows or Linux. Guided steps: **[Try it](https://zyvorai.github.io/zyvor-retail-site/try/)**.
+There are no Windows or Linux installers, and the one-command `get.sh` / `get.ps1` container trial is no longer published (since 0.32.0).
 
-```bash
-curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh | sh -s -- up --demo
-```
-
-Windows PowerShell uses `get.ps1` (WSL 2). The installer asks for that token, prints a one-time password and opens `http://127.0.0.1:8080`. More: **[Getting started](docs/GETTING-STARTED.md)** · **[Releases](docs/RELEASES.md)**.
-
-Evaluators who need the private source can still [ask sales for a ZIP](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot).
+Guided steps: **[Try it](https://zyvorai.github.io/zyvor-retail-site/try/)** · **[Getting started](docs/GETTING-STARTED.md)** · **[Releases](docs/RELEASES.md)**.
 
 ## Honest limits
 
@@ -140,8 +134,8 @@ The full table and what is not built yet: **[Intended use and limits](docs/INTEN
 
 | | |
 |---|---|
-| [Getting started](docs/GETTING-STARTED.md) | One-command trial, live demo, source ZIP |
-| [Try it](https://zyvorai.github.io/zyvor-retail-site/try/) | Guided Mac / Windows / Linux install |
+| [Getting started](docs/GETTING-STARTED.md) | Mac app, live demo, source ZIP |
+| [Try it](https://zyvorai.github.io/zyvor-retail-site/try/) | Guided Mac install |
 | [FAQ](docs/FAQ.md) | Can I run my real shop on it, AI, internet, stores, data, source |
 | [Modules](docs/MODULES.md) | Everything a trading day needs, and what is not built yet |
 | [Security overview](docs/SECURITY-OVERVIEW.md) | Controls you can point at, and what has not been done |
