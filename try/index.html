@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Try it | Zyvor Retail</title>
-<meta name="description" content="Try Zyvor Retail on your own Mac, Windows or Linux computer in about five minutes: one command, a guided walk-through, and a checklist for a shop owner. Fictional data only; not a certified tax system.">
+<meta name="description" content="Try Zyvor Retail on your own Mac with the desktop app: a guided walk-through, and a checklist for a shop owner. Fictional data only; not a certified tax system.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://zyvorai.github.io/zyvor-retail-site/try/">
 <link rel="icon" href="../assets/retail.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Zyvor Retail"><meta property="og:title" content="Try Zyvor Retail on your own computer"><meta property="og:description" content="One command, five minutes, fictional data. A guided trial for shop owners."><meta property="og:url" content="https://zyvorai.github.io/zyvor-retail-site/try/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Zyvor Retail"><meta property="og:title" content="Try Zyvor Retail on your own computer"><meta property="og:description" content="The Mac app, fictional data. A guided trial for shop owners."><meta property="og:url" content="https://zyvorai.github.io/zyvor-retail-site/try/">
 <meta property="og:image" content="https://zyvorai.github.io/zyvor-retail-site/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <script src="../theme.js"></script>
@@ -37,50 +37,24 @@
 <section class="hero sub-hero" id="top">
   <p class="kicker">Try it</p>
   <h1>Try Zyvor Retail on your <em>own computer.</em></h1>
-  <p class="lede">One command, about five minutes, and a shop full of invented products to look around. No sign-up, nothing to buy, and nothing leaves your machine.</p>
-  <div class="cta"><a class="btn primary" href="#start">Start: pick your computer</a><a class="btn" href="../#demo">Would rather not install?</a></div>
-  <ul class="chips" aria-label="What to expect"><li class="ok">About 5 minutes</li><li>Runs on your computer</li><li>Remove in one command</li><li class="warn">Fictional data only</li><li class="warn">Not a certified tax system</li></ul>
+  <p class="lede">A Mac app and a shop full of invented products to look around. No sign-up, nothing to buy, and your shop data stays on your machine.</p>
+  <div class="cta"><a class="btn primary" href="#start">Start: get the Mac app</a><a class="btn" href="../#demo">Would rather not install?</a></div>
+  <ul class="chips" aria-label="What to expect"><li class="ok">Mac with Apple silicon</li><li>Runs on your computer</li><li>Signed and notarized</li><li class="warn">Fictional data only</li><li class="warn">Not a certified tax system</li></ul>
 </section>
 
 <section id="start">
-  <div class="center"><p class="kicker">Step 1</p><h2>Pick your computer.</h2><p class="sub">We guessed from your browser; change it if we were wrong.</p></div>
-  <div class="controls"><div class="oseg" role="radiogroup" aria-label="Your computer">
-    <button type="button" role="radio" aria-checked="true" data-value="mac">Mac</button>
-    <button type="button" role="radio" aria-checked="false" data-value="windows">Windows</button>
-    <button type="button" role="radio" aria-checked="false" data-value="linux">Linux</button>
-  </div></div>
-
-  <div class="os-panel" data-os="mac">
-    <h3>Mac</h3>
-    <p>Open <strong>Terminal</strong> (Spotlight, type Terminal), paste this, press Return.</p>
-    <div class="cmdrow"><pre class="cmd" tabindex="0" aria-label="Install command for Mac"><code id="cmd-mac">curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh | sh -s -- up --demo</code></pre><button type="button" class="copy" data-copy="cmd-mac">Copy</button></div>
-    <p class="small">You need nothing installed first. If there is no container engine the installer offers to set one up (Homebrew, then podman) and asks before it does anything. Apple Silicon and Intel both work.</p>
-  </div>
-  <div class="os-panel" data-os="windows">
-    <h3>Windows</h3>
-    <p class="note warn"><strong>Not yet verified on a Windows PC.</strong> The script is tested with simulated Windows calls only. If you try it, please tell us what you see (feedback link at the bottom).</p>
-    <p>Open <strong>PowerShell</strong>, paste this, press Enter. It runs Zyvor Retail inside WSL 2 (Windows 10 version 2004 or later, or Windows 11).</p>
-    <div class="cmdrow"><pre class="cmd" tabindex="0" aria-label="Install command for Windows"><code id="cmd-windows">&amp; ([scriptblock]::Create((irm https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.ps1))) up --demo</code></pre><button type="button" class="copy" data-copy="cmd-windows">Copy</button></div>
-    <p class="small">If WSL or a container engine is missing it asks before setting them up. Windows will ask for administrator approval and a restart; after that, run the same command again.</p>
-  </div>
-  <div class="os-panel" data-os="linux">
-    <h3>Linux</h3>
-    <p>Open a terminal, paste this, press Enter.</p>
-    <div class="cmdrow"><pre class="cmd" tabindex="0" aria-label="Install command for Linux"><code id="cmd-linux">curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh | sh -s -- up --demo</code></pre><button type="button" class="copy" data-copy="cmd-linux">Copy</button></div>
-    <p class="small">If there is no container engine it offers to install podman with apt or dnf (sudo asks for your password) and asks first.</p>
-  </div>
+  <div class="center"><p class="kicker">Step 1</p><h2>Download the Mac app.</h2><p class="sub">Apple silicon only. There are no Windows or Linux installers.</p></div>
+  <div class="cta"><a class="btn primary" href="https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/Zyvor-Retail-0.32.0.dmg">Download Zyvor-Retail-0.32.0.dmg</a><a class="btn" href="https://github.com/zyvorai/zyvor-retail-site/releases/latest">Checksum and notes</a></div>
 </section>
-
-<section class="center" id="token"><p class="note"><strong>You need an access token.</strong> The Zyvor Retail image is private. <a href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20trial%20token">Ask us for a read-only token</a>. The installer asks for it once (the input is hidden), signs in, downloads the image, then signs out again so nothing stays on your machine. For scripts, set <code>RETAIL_GHCR_TOKEN</code> or pass <code>--token-file</code>.</p></section>
 
 <section class="tint" id="steps">
   <div class="center"><p class="kicker">Steps 2 to 4</p><h2>What you will see.</h2></div>
   <div class="step">
-    <div><h3><span class="n">2</span> The installer runs</h3><p>It downloads one small image, starts Zyvor Retail with a fictional catalogue, prints a one-time email and password, and opens your browser to <code>http://127.0.0.1:8080</code>.</p></div>
+    <div><h3><span class="n">2</span> Install and open it</h3><p>Open the download, drag Zyvor Retail to Applications and start it.</p></div>
     <picture class="pic shot"><img class="only-light" src="../shots/light-login.jpg" alt="Zyvor Retail sign-in page" width="1440" height="900" loading="lazy"><img class="only-dark" src="../shots/dark-login.jpg" alt="Zyvor Retail sign-in page in dark appearance" width="1440" height="900" loading="lazy"></picture>
   </div>
   <div class="step flip">
-    <div><h3><span class="n">3</span> Sign in with the printed password</h3><p>Use the email and password the installer printed (also saved under <code>~/.zyvor-retail/env</code>). There is no default password. Keep that file private.</p><ul class="words"><li><b>Email:</b> usually <code>owner@zyvor.local</code></li><li><b>Password:</b> the long random string the installer showed</li></ul></div>
+    <div><h3><span class="n">3</span> Create your sign-in</h3><p>Choose the admin email and a password of at least 12 characters, and keep the demo catalogue on. The app shows them once before the console opens; save them.</p></div>
     <picture class="pic shot"><img class="only-light" src="../shots/light-overview.jpg" alt="Zyvor Retail overview" width="1440" height="900" loading="lazy"><img class="only-dark" src="../shots/dark-overview.jpg" alt="Zyvor Retail overview in dark appearance" width="1440" height="900" loading="lazy"></picture>
   </div>
   <div class="step">
@@ -93,7 +67,7 @@
   <div class="center"><p class="kicker">Step 5</p><h2>A shop owner&rsquo;s test drive.</h2><p class="sub">Six things to try, about ten minutes. Tick them off as you go; your ticks stay in this browser only.</p>
   <p class="progress" id="drive-progress" aria-live="polite"><span id="drive-count">0</span> of 6 tried</p></div>
   <ol class="drive">
-<li class="tick"><label><input type="checkbox" data-k="drive-1"><span><b>Sign in</b></span></label><p>Use the email and password the installer printed.</p><p class="see"><span>You should see</span> The overview with what needs attention and a seven-day chart.</p></li>
+<li class="tick"><label><input type="checkbox" data-k="drive-1"><span><b>Sign in</b></span></label><p>Use the email and password you chose.</p><p class="see"><span>You should see</span> The overview with what needs attention and a seven-day chart.</p></li>
 <li class="tick"><label><input type="checkbox" data-k="drive-2"><span><b>Open a shift and sell something</b></span></label><p>Operations → Open shift, then Point of sale. Press <kbd>/</kbd>, type a product, Enter, take cash, see change due.</p><p class="see"><span>You should see</span> A tax invoice number and stock going down.</p><figure class="thumb"><img class="only-light" src="../shots/light-pos.jpg" alt="Point of sale" width="1440" height="900" loading="lazy"><img class="only-dark" src="../shots/dark-pos.jpg" alt="Point of sale, dark" width="1440" height="900" loading="lazy"></figure></li>
 <li class="tick"><label><input type="checkbox" data-k="drive-3"><span><b>Check a batch</b></span></label><p>Inventory → Batches, open a row.</p><p class="see"><span>You should see</span> Expiry, units and value at received cost.</p><figure class="thumb"><img class="only-light" src="../shots/light-inventory.jpg" alt="Inventory" width="1440" height="900" loading="lazy"><img class="only-dark" src="../shots/dark-inventory.jpg" alt="Inventory, dark" width="1440" height="900" loading="lazy"></figure></li>
 <li class="tick"><label><input type="checkbox" data-k="drive-4"><span><b>Read a suggestion</b></span></label><p>Inventory → Suggestions.</p><p class="see"><span>You should see</span> Reorder advice with the arithmetic shown on every line. Nothing is ordered until you submit a form.</p><figure class="thumb"><img class="only-light" src="../shots/light-suggestions.jpg" alt="Suggestions" width="1440" height="900" loading="lazy"><img class="only-dark" src="../shots/dark-suggestions.jpg" alt="Suggestions, dark" width="1440" height="900" loading="lazy"></figure></li>
@@ -104,27 +78,22 @@
 </section>
 
 <section class="tint" id="after">
-  <div class="center"><p class="kicker">Afterwards</p><h2>Check it, or take it away.</h2></div>
+  <div class="center"><p class="kicker">Afterwards</p><h2>Take it away.</h2></div>
   <div class="grid two">
-    <div class="card"><h3>Did everything install correctly?</h3><p>Run <code>~/.zyvor-retail/zyvor-retail test</code>. It checks health, readiness and that the printed password can sign in. <strong>all checks passed</strong> means everything works.</p></div>
-    <div class="card"><h3>Remove it</h3><p>Run <code>~/.zyvor-retail/zyvor-retail uninstall</code>. The containers and their data are deleted; only a small settings folder, <code>~/.zyvor-retail</code>, stays until you delete it.</p></div>
+    <div class="card"><h3>Where your data is</h3><p><code>~/Library/Application Support/Zyvor Retail</code></p></div>
+    <div class="card"><h3>Remove it</h3><p>Quit the app, then delete it from Applications and delete that folder.</p></div>
   </div>
 </section>
 
 <section id="help">
   <div class="center"><p class="kicker">If something goes wrong</p><h2>Common questions.</h2></div>
   <div class="faqs">
-<details><summary>Nothing opened, or the page cannot be reached</summary><p>Give it a minute after the command finishes, then run <code>~/.zyvor-retail/zyvor-retail status</code> and open the address the installer printed (usually <code>http://127.0.0.1:8080</code>). The app listens on this computer only.</p></details>
-<details><summary>It asked me to install something</summary><p>If there is no container engine it offers to install one (podman, using Homebrew on a Mac, or your package manager on Linux; WSL and podman on Windows). It always asks first. Answering no stops with the exact steps to do it yourself.</p></details>
-<details><summary>I forgot the password</summary><p>It is in <code>~/.zyvor-retail/env</code> as <code>RETAIL_ADMIN_PASSWORD</code>. Or uninstall and run the install command again (that creates a new empty shop).</p></details>
-<details><summary>Port 8080 is already in use</summary><p>Add a different port at the end of the command, for example <code>--port 8081</code>.</p></details>
-<details><summary>Windows: what happens the first time</summary><p>If WSL 2 is missing the script offers to install it. Windows asks for administrator approval, then you restart Windows, open Ubuntu once from the Start menu to create a Linux user, and run the same command again.</p></details>
-<details><summary>I am behind a company proxy or firewall</summary><p>The installer downloads from github.com and ghcr.io. Ask IT to allow both, or try from a home connection.</p></details>
-<details><summary>Can I see the source instead?</summary><p>The application source is private. Ask <a href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot">sales</a> what we can share with evaluators. The one-command trial uses a published container image, not the source ZIP.</p></details>
-<details><summary>Start over, or remove everything</summary><p><code>~/.zyvor-retail/zyvor-retail uninstall</code> deletes the containers and their data. To also delete the settings folder: <code>rm -rf ~/.zyvor-retail</code> (Windows: run it inside Ubuntu). Then run the install command again.</p></details>
+<details><summary>Does it run on an Intel Mac, Windows or Linux?</summary><p>No. The published app is for Macs with Apple silicon.</p></details>
+<details><summary>I forgot the password</summary><p>Quit the app and delete <code>~/Library/Application Support/Zyvor Retail</code>. The next start creates a new empty shop; the old data is gone.</p></details>
+<details><summary>Can I see the source instead?</summary><p>The application source is private. Ask <a href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot">sales</a> what we can share with evaluators.</p></details>
   </div>
-  <div class="center feedback"><h3>Tell us how it went.</h3><p>What worked, what confused you, what you wanted to see. If something failed, include the output of <code>~/.zyvor-retail/zyvor-retail test</code> and your computer type.</p>
-  <a class="btn primary" href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20trial%20feedback&amp;body=My%20computer%20(Mac%2FWindows%2FLinux)%3A%0A%0AWhat%20worked%3A%0A%0AWhat%20did%20not%3A%0A%0AOutput%20of%20the%20test%20command%20(if%20something%20failed)%3A%0A">Send feedback</a></div>
+  <div class="center feedback"><h3>Tell us how it went.</h3><p>What worked, what confused you, what you wanted to see. If something failed, include your macOS version.</p>
+  <a class="btn primary" href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20trial%20feedback">Send feedback</a></div>
 </section>
 </main>
 <footer>
@@ -133,7 +102,7 @@
     <div><h3>Trust</h3><a href="../#security">Security</a><a href="../#honest">Honest limits</a><a href="../#faq">FAQ</a></div>
     <div><h3>Zyvor AI Labs</h3><a href="https://zyvorai.github.io/zyvor-zyvora-site/">ZYVORA, the hospital OS</a><a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a></div>
   </div>
-  <p>&copy; Zyvor AI Labs. Release 0.31.0 pilot. All screens use fictional data.</p>
+  <p>&copy; Zyvor AI Labs. Release 0.32.0 pilot. All screens use fictional data.</p>
 </footer>
 <script src="../site.js"></script>
 <script src="try.js"></script>

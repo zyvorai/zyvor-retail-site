@@ -1,33 +1,21 @@
-# Releases and the one-command trial
+# Releases
 
-**Pilot release 0.31.0 · Fictional data only · Not a certified tax or accounting system.**
+**Pilot release 0.32.0 · Fictional data only · Not a certified tax or accounting system.**
 
-> **The one-command installer is not available at present:** this repository has no published GitHub release, so the `releases/latest/download` links return 404. Write to sales@zyvor.dev.
-
-GitHub Releases on this repository publish the small files the guided trial uses. There is **no application source** in these assets.
+[Download the latest release](https://github.com/zyvorai/zyvor-retail-site/releases/latest). Releases here carry the Mac app only; there is **no application source** in this repository.
 
 | Asset | Purpose |
 |---|---|
-| `get.sh` | Installer for **Mac and Linux**. Short, readable, and it only writes under `~/.zyvor-retail`. |
-| `get.ps1` | Installer for **Windows** (PowerShell; runs Retail in WSL 2). Not yet verified on a real Windows PC. |
-| `zyvor-retail-install.tar.gz` | Compose file and `install.sh` that `get.sh` downloads. |
-| `SHA256SUMS` | Checksums. `get.sh` refuses to run on a mismatch. |
+| `Zyvor-Retail-0.32.0.dmg` | The app for Macs with Apple silicon. Signed with Developer ID, notarized by Apple and stapled. |
+| `Zyvor-Retail-0.32.0.dmg.sha256` | Checksum: `shasum -a 256 -c Zyvor-Retail-0.32.0.dmg.sha256` |
 
-The container image is `ghcr.io/zyvorai/zyvor-retail:<version>` (private: sign in to ghcr.io with the token Zyvor provides).
+The app declares macOS 11 or later; 0.32.0 was tested on macOS 27.4 only. Intel Macs are not supported.
 
-## Commands
+Windows and Linux installers and the one-command container trial (`get.sh`, `get.ps1`) are no longer published.
 
-```bash
-curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh | sh -s -- up --demo
-```
+## 0.32.0
 
-```powershell
-& ([scriptblock]::Create((irm https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.ps1))) up --demo
-```
-
-Read the installer first if you like: download `get.sh`, open it, then run `sh get.sh up --demo`.
-
-Guided steps: [Try it](https://zyvorai.github.io/zyvor-retail-site/try/).
+30-day trial and licence key (soft enforcement: nothing is disabled without a key). Mac-only distribution. Schema **30**.
 
 ## 0.29.0
 

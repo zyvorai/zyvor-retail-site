@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="Zyvor Retail · Every store. Every detail. One place.">
 <meta name="twitter:description" content="POS, stock, purchasing, pickup storefront and bookkeeping for multi-store retail.">
 <meta name="twitter:image" content="https://zyvorai.github.io/zyvor-retail-site/assets/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zyvor Retail","applicationCategory":"BusinessApplication","operatingSystem":"macOS, Windows, Linux, containers, Kubernetes","description":"Retail application for a company with several stores: point of sale, batch and expiry stock ledger, purchasing, customers, loyalty, pickup storefront and double-entry bookkeeping.","publisher":{"@type":"Organization","name":"Zyvor AI Labs"},"url":"https://zyvorai.github.io/zyvor-retail-site/","offers":[{"@type":"Offer","name":"Store licence, per store per year (India, incl. 18% GST)","price":"5999","priceCurrency":"INR","url":"https://zyvor.dev/buy"},{"@type":"Offer","name":"Store licence, per store per year (outside India, excl. tax)","price":"61","priceCurrency":"USD","url":"https://zyvor.dev/buy"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zyvor Retail","applicationCategory":"BusinessApplication","operatingSystem":"macOS","description":"Retail application for a company with several stores: point of sale, batch and expiry stock ledger, purchasing, customers, loyalty, pickup storefront and double-entry bookkeeping.","publisher":{"@type":"Organization","name":"Zyvor AI Labs"},"url":"https://zyvorai.github.io/zyvor-retail-site/","offers":[{"@type":"Offer","name":"Store licence, per store per year (India, incl. 18% GST)","price":"5999","priceCurrency":"INR","url":"https://zyvor.dev/buy"},{"@type":"Offer","name":"Store licence, per store per year (outside India, excl. tax)","price":"61","priceCurrency":"USD","url":"https://zyvor.dev/buy"}]}</script>
 <script src="theme.js"></script>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -53,7 +53,7 @@
   <p class="lede"><strong>Sell at the counter, count the shelf, pay the supplier and close the books</strong> from one calm console. Built for a company that runs several stores.</p>
   <div class="cta"><a class="btn primary" href="try/">Try it on your computer</a><a class="btn" href="#demo">Live demo</a><a class="btn" href="#see">See the screens</a><a class="btn" href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot">Ask about a pilot</a></div>
   <ul class="chips" aria-label="Status">
-    <li class="ok">Runs with no packages</li><li class="ok">Keyboard-first</li><li>Self-hosted</li><li>Light and dark</li><li class="warn">Pilot release 0.29.0</li><li class="warn">Synthetic data only</li><li class="warn">Not a certified tax system</li>
+    <li class="ok">Runs with no packages</li><li class="ok">Keyboard-first</li><li>Self-hosted</li><li>Light and dark</li><li class="warn">Pilot release 0.32.0</li><li class="warn">Synthetic data only</li><li class="warn">Not a certified tax system</li>
   </ul>
   <div class="window" role="group" aria-label="A screenshot of the Zyvor Retail overview (synthetic data)"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
     <img class="only-light" src="shots/light-overview.jpg" alt="Zyvor Retail overview: net revenue, gross profit, inventory value and replenishment, with quick actions (synthetic data)" width="1440" height="900" fetchpriority="high" decoding="async"><img class="only-dark" src="shots/dark-overview.jpg" alt="Zyvor Retail overview in dark mode (synthetic data)" width="1440" height="900" loading="lazy" decoding="async"></div>
@@ -155,7 +155,7 @@
   <div class="center"><p class="kicker">Deploy</p><h2>From a laptop to a cluster.</h2><p class="sub">The same application, four ways to run it.</p></div>
   <div class="grid">
     <div class="card rv"><h3>Local</h3><p>Python 3.12 with SQLite. One command, no packages, no build step, nothing leaves your machine.</p></div>
-    <div class="card rv"><h3>Native desktop</h3><p>Optional Tauri shell with a bundled sidecar for macOS, Linux and Windows. Same console on loopback; not durable offline POS. Unsigned pilot builds.</p></div>
+    <div class="card rv"><h3>Native desktop</h3><p>An app for Macs with Apple silicon, signed and notarized. Same console on loopback; not durable offline POS.</p></div>
     <div class="card rv"><h3>Compose with HTTPS</h3><p>A standalone stack with Envoy terminating TLS, redirects, rate limits and private operations routes.</p></div>
     <div class="card rv"><h3>Kubernetes</h3><p>Non-root pods, probes, default-deny network policies, data and backup volumes, an edge-only autoscaler and a scheduled verified backup.</p></div>
   </div>
@@ -179,11 +179,8 @@
 </section>
 
 <section class="tint try-band" id="install">
-  <div class="center"><p class="kicker">Try it on your computer</p><h2>Install it in five minutes.</h2><p class="sub">One command, invented products, nothing leaves your machine. Mac, Windows and Linux. <a href="try/">Start the guided trial</a>.</p></div>
-  <div class="cta"><a class="btn primary" href="try/">Open the guided trial</a><a class="btn" href="#demo">Would rather not install? Live demo</a></div>
-  <pre class="cmd" tabindex="0"><code>curl -fsSL https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/get.sh | sh -s -- up --demo</code></pre>
-  <p class="small center">Windows PowerShell uses <code>get.ps1</code> instead — see <a href="try/">Try it</a>. Evaluators who need the private source can still <a href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot">ask sales for a ZIP</a>.</p>
-  <div class="center"><div class="card rv" style="max-width:640px;margin:1.5rem auto;text-align:left"><h3>Windows desktop installer</h3><p>Windows 10/11 x64 installer (.exe), unsigned. Needs a 30-day trial key from <a href="mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20Windows%2030-day%20trial%20key">sales@zyvor.dev</a>; the app verifies the key, not the installer.</p><p><a class="btn" href="https://github.com/zyvorai/zyvor-retail-site/releases/download/v0.32.0-windows/Zyvor-Retail-0.32.0-Setup-x64.exe">Download for Windows (x64, 0.32.0)</a></p><p class="small">SHA-256 <code>3e75723898c8d4411e2832ab62623a11c845f77ee9ca88aeb1462c1309810f48</code>; also published beside the installer as <code>Zyvor-Retail-0.32.0-Setup-x64.exe.sha256</code>.</p><p class="small">Unsigned build: Windows SmartScreen may show an unknown-publisher warning; choose More info, then Run anyway. A signed build is coming.</p></div></div>
+  <div class="center"><p class="kicker">Try it on your computer</p><h2>Get the Mac app.</h2><p class="sub">For Macs with Apple silicon. Signed and notarized. Invented products to explore, and nothing leaves your machine. There are no Windows or Linux installers. <a href="try/">Guided steps</a>.</p></div>
+  <div class="cta"><a class="btn primary" href="https://github.com/zyvorai/zyvor-retail-site/releases/latest/download/Zyvor-Retail-0.32.0.dmg">Download for Mac (0.32.0)</a><a class="btn" href="#demo">Would rather not install? Live demo</a></div>
 </section>
 
 <section id="pricing">
