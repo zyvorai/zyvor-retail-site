@@ -1,6 +1,6 @@
 <div align="center">
 
-![Zyvor Retail: every store, every detail, one place.](docs/assets/readme-hero.jpg)
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Retail: every store, every detail, one place.">
 
 # Zyvor Retail
 
