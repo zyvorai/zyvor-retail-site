@@ -136,12 +136,6 @@ The full table and what is not built yet: **[Intended use and limits](docs/INTEN
 
 ---
 
-## Trial and pricing
-
-Ask sales@zyvor.dev for a free 30-day trial key (Zyvor Retail 0.32.0 and later; paste it under **Enter licence key**), then a one-year licence key. Soft enforcement: up to 3 nodes are free for your own internal operations, production included, under the Zyvor Retail Free Use Addendum; other production use beyond 3 nodes (see the [Free Use Addendum](FREE-USE-ADDENDUM.md)) needs a commercial license and no data is touched. List prices (one-year licence): store ₹5,999 per year, about US$61 excl. tax outside India (up to 3 registers; extra register ₹999, about US$10); Chain ₹4,999 per store per year, about US$50, minimum 3 stores (₹14,997, about US$151). Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Custom pricing: sales@zyvor.dev. [Buy](https://zyvor.dev/buy#zyvor-retail).
-
----
-
 ## Documentation
 
 | | |
@@ -168,8 +162,14 @@ Ask sales@zyvor.dev for a free 30-day trial key (Zyvor Retail 0.32.0 and later; 
 
 </div>
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Retail Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
+
+A 30-day trial key is available from sales@zyvor.dev.
