@@ -2,6 +2,8 @@
 
 **Pilot release 0.31.0 · Fictional data only · Not a certified tax or accounting system.**
 
+> **The one-command installer is not available at present:** this repository has no published GitHub release, so the `releases/latest/download` links return 404. Write to sales@zyvor.dev.
+
 GitHub Releases on this repository publish the small files the guided trial uses. There is **no application source** in these assets.
 
 | Asset | Purpose |

@@ -2,6 +2,8 @@
 
 **Pilot release 0.29.0 · Fictional data only · Not a certified tax or accounting system.**
 
+> **The one-command installer is not available at present:** this repository has no published GitHub release, so the `releases/latest/download` links return 404. Write to sales@zyvor.dev.
+
 Three ways to try Zyvor Retail: a one-command install on your computer, a live demo in the browser, or a source ZIP for evaluators.
 
 ## 1. Try it on your computer (recommended)
