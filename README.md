@@ -168,3 +168,9 @@ Ask sales@zyvor.dev for a free 30-day trial key (Zyvor Retail 0.32.0 and later; 
 <sub>Zyvor Retail is built by [Zyvor AI Labs](https://zyvor.dev), who also make [ZYVORA, the hospital OS](https://zyvorai.github.io/zyvor-zyvora-site/). Release 0.29.0 pilot. All screens use fictional data. No application source is published here.</sub>
 
 </div>
+
+## License
+
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+
+**Free, with no order** ([Retail Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
