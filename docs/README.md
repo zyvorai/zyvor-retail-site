@@ -6,7 +6,7 @@ These pages are for people evaluating Zyvor Retail: shop owners, managers and th
 
 | Start here | |
 |---|---|
-| [Getting started](GETTING-STARTED.md) | One-command trial, live demo, source ZIP |
+| [Getting started](GETTING-STARTED.md) | One-command trial, source ZIP |
 | [Try it](https://zyvorai.github.io/zyvor-retail-site/try/) | Guided Mac install |
 | [Releases](RELEASES.md) | Installer assets and checksums |
 | [FAQ](FAQ.md) | Can I run my real shop on it, AI, internet, stores, data, source |

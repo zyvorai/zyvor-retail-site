@@ -6,7 +6,7 @@
 Treat it as a pilot. The core trading, stock, GST invoice and ledger flows work and are tested, but payment gateways, hardware drivers and certified statutory filing are not there. Pilot it alongside your existing process first. See [Intended use and limits](INTENDED-USE.md).
 
 ### How do I try it without buying anything?
-Three ways: the [Mac app](https://zyvorai.github.io/zyvor-retail-site/try/) (Apple silicon); the [live demo](https://zyvorai.github.io/zyvor-retail-site/#demo) in the browser; or ask [sales](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot) for a source ZIP.
+Two ways: the [Mac app](https://zyvorai.github.io/zyvor-retail-site/try/) (Apple silicon), or ask [sales](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot) for a source ZIP.
 
 ### Is there AI in it?
 Two features. **Suggestions** is a statistical forecast, not a trained model: reorder and expiry advice that shows its arithmetic. **Ask your store** answers plain-language questions from your own records (including a journal tax summary that is not tax advice). By default it uses built-in rules and makes no network call. An optional language model you connect stays off until configured and never sees customer details.

@@ -2,7 +2,7 @@
 
 **Pilot release 0.32.0 · Fictional data only · Not a certified tax or accounting system.**
 
-Three ways to try Zyvor Retail: the Mac app, a live demo in the browser, or a source ZIP for evaluators.
+Two ways to try Zyvor Retail: the Mac app, or a source ZIP for evaluators. The hosted demo is offline at the moment.
 
 ## 1. The Mac app (Apple silicon)
 
@@ -13,16 +13,6 @@ Three ways to try Zyvor Retail: the Mac app, a live demo in the browser, or a so
 Data stays in `~/Library/Application Support/Zyvor Retail`. To remove everything, delete the app and that folder. A 30-day trial key is available from [sales@zyvor.dev](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20trial%20key).
 
 There are no Windows or Linux installers, and the one-command container trial is no longer published. Checksums: [Releases](RELEASES.md).
-
-## 2. The live demo (no install)
-
-A running copy with a fictional store. Open it from the [website](https://zyvorai.github.io/zyvor-retail-site/#demo).
-
-| | |
-|---|---|
-| **Storefront** (no login needed) | Browse, search, add to the bag and send a pickup request. Nothing is charged online. |
-| **Staff console** (login on request) | [Request a demo login](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20demo%20login&body=Hi%2C%20please%20send%20me%20the%20demo%20login%20for%20Zyvor%20Retail.%0A%0AName%3A%0ACompany%3A). |
-| **Please note** | Shared fictional data only. Not for real customer data. |
 
 ### Sixty seconds: what to click
 

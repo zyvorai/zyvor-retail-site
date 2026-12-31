@@ -10,7 +10,7 @@
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fzyvorai.github.io%2Fzyvor-retail-site%2F&label=website&labelColor=1d1d1f&up_color=f0397a)](https://zyvorai.github.io/zyvor-retail-site/) [![Data](https://img.shields.io/badge/data-fictional%20only-30d158?labelColor=1d1d1f)](docs/INTENDED-USE.md) [![Tax](https://img.shields.io/badge/tax%20system-not%20certified-ff9f0a?labelColor=1d1d1f)](docs/INTENDED-USE.md)
 
-[**Try it on your computer**](https://zyvorai.github.io/zyvor-retail-site/try/) · [**Live demo**](https://zyvorai.github.io/zyvor-retail-site/#demo) · [**Watch**](https://zyvorai.github.io/zyvor-retail-site/#watch) · [**Docs**](docs/README.md) · [**Ask about a pilot**](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot)
+[**Try it on your computer**](https://zyvorai.github.io/zyvor-retail-site/try/) · [**Watch**](https://zyvorai.github.io/zyvor-retail-site/#watch) · [**Docs**](docs/README.md) · [**Ask about a pilot**](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20pilot)
 
 </div>
 
@@ -136,15 +136,9 @@ Hashed passwords, opaque HttpOnly sessions, CSRF protection, persistent throttle
 
 ---
 
-## Try the live demo
+## Hosted demo
 
-A running copy with a fictional store: four weeks of sales, low stock, a pickup request and an expiring batch are already there, so the reorder suggestions have something to work from.
-
-- **Storefront**, no login needed: browse, search, add to the bag and send a pickup request. Nothing is charged online.
-- **Staff console**, login on request: [ask for one](mailto:sales@zyvor.dev?subject=Zyvor%20Retail%20demo%20login&body=Hi%2C%20please%20send%20me%20the%20demo%20login%20for%20Zyvor%20Retail.%0A%0AName%3A%0ACompany%3A). It is a cashier account.
-- **Please note:** every visitor shares the same fictional data, so you may see other people's test sales. It is a shared demo on a test machine, not for real customer data.
-
-Open it from the **[website](https://zyvorai.github.io/zyvor-retail-site/#demo)**. A 60-second tour is in **[Getting started](docs/GETTING-STARTED.md#sixty-seconds-what-to-click)**.
+The hosted demo is offline at the moment. Use the Mac app below, or write to [sales@zyvor.dev](mailto:sales@zyvor.dev) for a walkthrough.
 
 ## Try it on your computer
 
